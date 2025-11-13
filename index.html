@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>That Cookie 🍪</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: linear-gradient(180deg, #b2f0f5, #a0e7e5);
+      color: #333;
+    }
+
+    header {
+      background-color: #008b8b;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      height: 55px;
+      width: auto;
+      border-radius: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    h1, h2, h3 {
+      text-align: center;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .hero img {
+      width: 250px;
+      border-radius: 15px;
+      margin-top: 20px;
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    .shop {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .cookie {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 15px;
+      width: 200px;
+      text-align: center;
+    }
+
+    .cookie img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .cookie button {
+      background-color: #20b2aa;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .cookie button:hover {
+      background-color: #148f86;
+    }
+
+    .cart {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .cart button {
+      background-color: #007c80;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .cart button:hover {
+      background-color: #006060;
+    }
+
+    .checkout-form {
+      display: none;
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .checkout-form form {
+      max-width: 400px;
+      margin: auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .checkout-form label {
+      display: block;
+      margin: 10px 0;
+      text-align: left;
+    }
+
+    .checkout-form input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .checkout-form button {
+      margin-top: 15px;
+      background-color: #20b2aa;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .checkout-form button:hover {
+      background-color: #148f86;
+    }
+
+    #contact {
+      text-align: center;
+      background-color: #b2f0f5;
+      padding: 30px 0;
+    }
+
+    .social {
+      display: inline-block;
+      background-color: #20b2aa;
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      margin: 10px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .social:hover {
+      background-color: #148f86;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #008b8b;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="logo.png" alt="That Cookie Logo">
+    <h1>That Cookie</h1>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h2>Fresh. Sweet. Perfect.</h2>
+  <p>Welcome to That Cookie — the home of handmade cookies baked fresh daily!</p>
+  <img src="https://images.unsplash.com/photo-1605478371425-c6d0b1b1a0b8?w=800" alt="Cookies">
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p style="text-align:center; max-width:600px; margin:auto;">
+    That Cookie is all about delivering happiness, one bite at a time.  
+    Each cookie is made from scratch with quality ingredients, baked to golden perfection, and delivered fresh to you!
+  </p>
+</section>
+
+<section id="shop">
+  <h2>Shop Cookies</h2>
+  <div class="shop">
+    <div class="cookie">
+      <img src="https://images.unsplash.com/photo-1628191010660-782a0cc1b6d1?w=800" alt="Chocolate Chip Cookie">
+      <h3>Chocolate Chip</h3>
+      <p>$3.00</p>
+      <button onclick="addToCart('Chocolate Chip', 3.00)">Add to Cart</button>
+    </div>
+
+    <div class="cookie">
+      <img src="https://images.unsplash.com/photo-1607083200946-20cf3b0d1b3c?w=800" alt="Sugar Cookie">
+      <h3>Sugar Cookie</h3>
+      <p>$3.00</p>
+      <button onclick="addToCart('Sugar Cookie', 3.00)">Add to Cart</button>
+    </div>
+
+    <div class="cookie">
+      <img src="https://images.unsplash.com/photo-1626021362587-b07a799a64c9?w=800" alt="Oatmeal Raisin Cookie">
+      <h3>Oatmeal Raisin</h3>
+      <p>$3.00</p>
+      <button onclick="addToCart('Oatmeal Raisin', 3.00)">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="cart">
+    <h3>Your Cart</h3>
+    <p id="cart-items">No items yet.</p>
+    <p><strong>Total:</strong> $<span id="cart-total">0.00</span></p>
+    <button onclick="checkout()">Checkout</button>
+  </div>
+
+  <div class="checkout-form" id="checkout-form">
+    <h3>Checkout Details</h3>
+    <form onsubmit="submitOrder(event)">
+      <label>Zip Code:<input type="text" id="zip" required></label>
+      <label>Billing Address:<input type="text" id="billing" required></label>
+      <label>Second Billing Address (optional):<input type="text" id="billing2"></label>
+      <label>State:<input type="text" id="state" required></label>
+      <label>Credit Card Number:<input type="text" id="ccnum" required></label>
+      <button type="submit">Submit Order</button>
+    </form>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Follow & Contact Us</h2>
+  <p>We’d love to hear from you! Connect with us below:</p>
+  <a class="social" href="https://www.tiktok.com/@thatcookie4" target="_blank">TikTok</a>
+  <a class="social" href="mailto:Thatcookie3.0@gmail.com">Email</a>
+</section>
+
+<footer>
+  <p>© 2025 That Cookie. All rights reserved.</p>
+</footer>
+
+<script>
+  let cart = [];
+
+  function addToCart(item, price) {
+    const existing = cart.find(c => c.item === item);
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      cart.push({ item, price, qty: 1 });
+    }
+    updateCart();
+  }
+
+  function removeFromCart(item) {
+    cart = cart.filter(c => c.item !== item);
+    updateCart();
+  }
+
+  function updateCart() {
+    const cartEl = document.getElementById("cart-items");
+    if (cart.length === 0) {
+      cartEl.innerHTML = "No items yet.";
+      document.getElementById("cart-total").textContent = "0.00";
+      return;
+    }
+
+    cartEl.innerHTML = "";
+    let total = 0;
+
+    cart.forEach(c => {
+      total += c.price * c.qty;
+      const div = document.createElement("div");
+      div.style.display = "flex";
+      div.style.justifyContent = "space-between";
+      div.style.marginBottom = "5px";
+      const text = document.createElement("span");
+      text.textContent = `${c.item} x${c.qty} - $${(c.price * c.qty).toFixed(2)}`;
+      const btn = document.createElement("button");
+      btn.textContent = "Remove";
+      btn.style.backgroundColor = "#ff4d4d";
+      btn.style.padding = "2px 6px";
+      btn.style.borderRadius = "5px";
+      btn.style.fontSize = "0.8em";
+      btn.addEventListener("click", () => removeFromCart(c.item));
+      div.appendChild(text);
+      div.appendChild(btn);
+      cartEl.appendChild(div);
+    });
+
+    document.getElementById("cart-total").textContent = total.toFixed(2);
+  }
+
+  function checkout() {
+    if (cart.length === 0) {
+      alert("Your cart is empty!");
+      return;
+    }
+    document.getElementById("checkout-form").style.display = "block";
+    document.getElementById("checkout-form").scrollIntoView({ behavior: "smooth" });
+  }
+
+  function submitOrder(event) {
+    event.preventDefault();
+
+    const zip = document.getElementById("zip").value;
+    const billing = document.getElementById("billing").value;
+    const billing2 = document.getElementById("billing2").value;
+    const state = document.getElementById("state").value;
+    const ccnum = document.getElementById("ccnum").value;
+
+    let orderSummary = "Order Submitted!\n\n";
+    orderSummary += "Items:\n";
+    cart.forEach(c => {
+      orderSummary += `${c.item} x${c.qty} - $${(c.price * c.qty).toFixed(2)}\n`;
+    });
+    orderSummary += `Total: $${cart.reduce((sum, c) => sum + c.price * c.qty, 0).toFixed(2)}\n\n`;
+    orderSummary += `Billing Address: ${billing}\n`;
+    if(billing2) orderSummary += `Second Address: ${billing2}\n`;
+    orderSummary += `State: ${state}\n`;
+    orderSummary += `Zip Code: ${zip}\n`;
+    orderSummary += `Credit Card: ${ccnum}\n`;
+
+    alert(orderSummary);
+
+    cart = [];
+    updateCart();
+    document.getElementById("checkout-form").style.display = "none";
+    event.target.reset();
+  }
+</script>
+
+</body>
+</html>
